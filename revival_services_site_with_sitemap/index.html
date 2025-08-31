@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Revival Services — House & Property Care in La Crosse, WI</title>
+  <meta name="description" content="Revival Services is a student-run house services company in La Crosse, WI. We provide mowing, landscaping, seal coating, window washing, and tree & bush trimming." />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#home">Revival Services</a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="btn small">Get Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Revival Services</h1>
+          <p>Your trusted local house services team in La Crosse, WI. From mowing to seal coating, we handle it all.</p>
+          <a class="btn" href="#contact">Request a Free Quote</a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero.svg" alt="House services illustration" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="cards">
+          <article class="card"><h3>Mowing</h3><p>Keep your lawn clean and sharp with regular or one-time mowing.</p></article>
+          <article class="card"><h3>Landscaping</h3><p>Mulch, edging, plantings, and more to transform your property.</p></article>
+          <article class="card"><h3>Seal Coating</h3><p>Protect and refresh your driveway with our professional seal coat service.</p></article>
+          <article class="card"><h3>Window Washing</h3><p>Crystal-clear windows for a fresh look inside and out.</p></article>
+          <article class="card"><h3>Tree & Bush Trimming</h3><p>Neat, safe, and healthy trimming for trees, shrubs, and bushes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Recent Work</h2>
+        <div class="gallery">
+          <figure class="tile"><img src="assets/project1.svg" alt=""><figcaption>Lawn mowing & edging</figcaption></figure>
+          <figure class="tile"><img src="assets/project2.svg" alt=""><figcaption>Driveway seal coat</figcaption></figure>
+          <figure class="tile"><img src="assets/project3.svg" alt=""><figcaption>Tree trimming</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">About Us</h2>
+          <p>Revival Services is a student-run company based in La Crosse, WI. We pride ourselves on reliable, affordable, and professional house services for our community.</p>
+        </div>
+        <div class="about-card">
+          <strong>Revival Services</strong><br/>
+          Serving La Crosse, WI<br/>
+          <p>Email: <a href="mailto:revivalservices@gmail.com">revivalservices@gmail.com</a></p>
+          <p>Phone: <a href="tel:+15551234567">(555) 123-4567</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Get a Free Quote</h2>
+        <form id="quoteForm" class="form">
+          <label>Name<input name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Service<select name="service">
+            <option>Mowing</option><option>Landscaping</option><option>Seal Coating</option><option>Window Washing</option><option>Tree & Bush Trimming</option>
+          </select></label>
+          <label>Details<textarea name="details"></textarea></label>
+          <button class="btn">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Revival Services — La Crosse, WI</p>
+    </div>
+  </footer>
+</body>
+</html>
